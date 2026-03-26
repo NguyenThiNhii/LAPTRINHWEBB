@@ -92,11 +92,12 @@
             background-color: #004494;
         }
     </style>
+    <script src="./js/register.js"></script>
 </head>
 <body>
 
     <div class="navbar">
-        <a href="#">Home</a> | <a href="#">Đăng nhập</a> | <a href="#"><b>Đăng ký</b></a>
+        <a href="#">Home</a> | <a href="./index.html">Đăng nhập</a> | <a href="./register.html"><b>Đăng ký</b></a>
     </div>
 
     <div class="register-container">
@@ -105,26 +106,26 @@
         <form>
             <div class="form-group">
                 <label>Username</label>
-                <input type="text">
+                <input type="text" id="username" placeholder="Nhập username">
             </div>
 
             <div class="form-group">
                 <label>Mật khẩu</label>
-                <input type="password">
+                <input type="password" id="password" placeholder="Nhập mật khẩu">
             </div>
 
             <div class="form-group">
                 <label>Nhập lại mật khẩu</label>
-                <input type="password">
+                <input type="password" id="confirmPassword" placeholder="Nhập lại mật khẩu">
             </div>
 
             <div class="form-group">
                 <label>Email</label>
-                <input type="email">
+                <input type="email" id="email" placeholder="Nhập email">
             </div>
 
             <div class="footer-form">
-                <a href="#">Đã có tài khoản</a>
+                <a href="./index.html">Đã có tài khoản</a>
                 <button type="submit" class="btn-submit">Đăng ký</button>
             </div>
         </form>
